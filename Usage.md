@@ -1,3 +1,6 @@
 # Certificate Configuration.
 
-![Cerificates](media/cert_configuration.m4v)
+[![Certificate Configuration][cert-configuration]]
+
+
+[cert-configuration]: media/cert_configuration.m4v
