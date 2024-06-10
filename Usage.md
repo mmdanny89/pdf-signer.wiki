@@ -1,1 +1,3 @@
-Welcome to the pdf-signer wiki!
+# Certificate Configuration.
+
+![Cerificates](media/cert_configuration.m4v)
