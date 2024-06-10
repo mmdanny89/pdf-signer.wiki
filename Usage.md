@@ -1,5 +1,6 @@
 # Sign Document.
 
-<video src="sign_doc.mov" controls="controls">
-</video>
+
+  <source src="media/sign_doc.mov">
+
 
