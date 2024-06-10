@@ -4,7 +4,7 @@
 
 # Sign PDF Document.
 
-# Verified Signed PDF Document.
+# Verify Signed PDF Document.
 
 
 <video controls>
